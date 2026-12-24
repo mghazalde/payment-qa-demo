@@ -9,3 +9,4 @@ export function compare({ UI, API, DB }: Record<Layer, Payment>): Difference[] {
   }
   return diffs;
 }
+
