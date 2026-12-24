@@ -1,0 +1,22 @@
+{
+  "name": "payment-qa-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node app/server.mjs",
+    "test": "playwright test",
+    "report": "allure generate allure-results --clean -o allure-report",
+    "report:open": "allure open allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "22.19.15",
+    "allure-commandline": "2.36.0",
+    "allure-playwright": "3.16.0",
+    "typescript": "5.9.3"
+  }
+}
